@@ -2,6 +2,11 @@ using System.Collections.Generic;
 
 public static class QueueManager
 {
+    /// <summary>
+    /// Добавляет студента в электронную очередь.
+    /// </summary>
+    /// <param name="students">Список студентов.</param>
+    /// <param name="name">Имя добавляемого студента.</param>
     public static void AddStudent(List<string> students, string name)
     {
         if (students == null)
@@ -20,4 +25,3 @@ public static class QueueManager
         Console.WriteLine($"Студент {name} добавлен в очередь.");
     }
 }
-
