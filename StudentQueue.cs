@@ -29,6 +29,7 @@ public static class QueueManager
     /// </summary>
     public static void RemoveStudent(List<string> students, string name)
     {
-
+    	students.Remove(name);
+    	Console.WriteLine($"Студент {name} удален из очереди.");
     }
 }
