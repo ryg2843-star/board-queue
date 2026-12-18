@@ -31,6 +31,12 @@ public static class QueueManager
     /// </summary>
     public static void RemoveStudent(List<string> students, string name)
     {
+        if (students == null)
+        {
+            Console.WriteLine("Ошибка: список очереди не создан.");
+            return;
+        }
+
         if (string.IsNullOrWhiteSpace(name))
         {
             Console.WriteLine("Ошибка: имя студента не указано.");
