@@ -29,6 +29,8 @@ public static class QueueManager
     /// <summary>
     /// Удаляет студента из электронной очереди.
     /// </summary>
+    /// <param name="students">Список студентов.</param>
+    /// <param name="name">Имя удаляемого студента.</param>
     public static void RemoveStudent(List<string> students, string name)
     {
         if (students == null)
