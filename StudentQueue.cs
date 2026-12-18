@@ -24,4 +24,11 @@ public static class QueueManager
         students.Add(name);
         Console.WriteLine($"Студент {name} добавлен в очередь.");
     }
+    /// <summary>
+    /// Удаляет студента из электронной очереди.
+    /// </summary>
+    public static void RemoveStudent(List<string> students, string name)
+    {
+
+    }
 }
