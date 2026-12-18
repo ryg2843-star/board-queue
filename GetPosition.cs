@@ -4,14 +4,8 @@ public static partial class BoardQueue
 {
     public static int GetPosition(List<string> queue, string name)
     {
-        for (int i = 0; i < queue.Count; i++)
-        {
-            if (queue[i] == name)
-            {
-                return i + 1;
-            }
-        }
+        int index = queue.IndexOf(name);
 
-        return -1;
+        return index == -1 ? -1 : index + 1;
     }
 }
