@@ -2,7 +2,7 @@ using System.Collections.Generic;
 
 public static partial class BoardQueue
 {
-    // Вызывает следующего студента из очереди.
+    // Вызывает первого студента из очереди для ответа у доски.
     public static string CallNext(List<string> queue)
     {
         // Проверяем, есть ли студенты в очереди.
