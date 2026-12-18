@@ -1,3 +1,4 @@
+
 using System.Collections.Generic;
 
 public static class QueueManager
@@ -24,12 +25,19 @@ public static class QueueManager
         students.Add(name);
         Console.WriteLine($"Студент {name} добавлен в очередь.");
     }
+
     /// <summary>
     /// Удаляет студента из электронной очереди.
     /// </summary>
     public static void RemoveStudent(List<string> students, string name)
     {
-    	students.Remove(name);
-    	Console.WriteLine($"Студент {name} удален из очереди.");
+        if (string.IsNullOrWhiteSpace(name))
+        {
+            Console.WriteLine("Ошибка: имя студента не указано.");
+            return;
+        }
+
+        students.Remove(name);
+        Console.WriteLine($"Студент {name} удален из очереди.");
     }
 }
