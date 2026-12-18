@@ -5,6 +5,9 @@ public static partial class BoardQueue
 {
     public static void ShowQueue(List<string> queue)
     {
-        throw new NotImplementedException();
+        foreach (string student in queue)
+        {
+            Console.WriteLine(student);
+        }
     }
 }
